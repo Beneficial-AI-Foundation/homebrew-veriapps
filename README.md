@@ -10,7 +10,7 @@ brew install beneficial-ai-foundation/veriapps/<name>
 | Formula | Programs | VeriApps page |
 |---|---|---|
 | `leantls` | `tlsget`, `lbrowse` | https://veriapps.org/apps/leantls/ |
-| `lean-zip` | `leanzip` | https://veriapps.org/apps/lean-zip/ |
+| `leanzip` (also `lean-zip`) | `leanzip` | https://veriapps.org/apps/lean-zip/ |
 | `leangrep` | `leangrep` | https://veriapps.org/apps/leangrep/ |
 | `lean-webp` | `webp-verify` | https://veriapps.org/apps/lean-webp/ |
 
