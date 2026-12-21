@@ -2,19 +2,19 @@
 class Leangrep < Formula
   desc "Port of ripgrep to Lean: recursive regex search"
   homepage "https://veriapps.org/apps/leangrep/"
-  version "0.1.0-poc.2.2"
+  version "0.1.0-poc.2.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://verilib.org/v2/repo/5500/releases/6f6601d7d4f02df02b48e837365e17b8d5425196/files/macos-arm64/leangrep-macos-arm64.zip"
-      sha256 "a8b0fb2c1a44c665caa73c2a5f9f3bd96fec15a6c2cd8348365aa7c0bd44a805"
+      url "https://verilib.org/v2/repo/5500/releases/c986fe1bddca3198be147c1a74584a4c28d43deb/files/macos-arm64/leangrep-macos-arm64.zip"
+      sha256 "659dae4f679636a6e40114408bf51bfab162ec2bb94f19a74fd812e191f097aa"
     end
   end
   on_linux do
     on_intel do
-      url "https://verilib.org/v2/repo/5500/releases/6f6601d7d4f02df02b48e837365e17b8d5425196/files/linux-x86_64/leangrep-linux-x86_64.tar.gz"
-      sha256 "0753695871ee38311557d55efd00fbc9e45538ca91392a47e3053f86fd271821"
+      url "https://verilib.org/v2/repo/5500/releases/c986fe1bddca3198be147c1a74584a4c28d43deb/files/linux-x86_64/leangrep-linux-x86_64.tar.gz"
+      sha256 "536dab97c788de1d1691708f3aa56e16ad72546f73a7fbfe54904e5cf3cf1054"
     end
   end
 
