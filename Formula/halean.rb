@@ -5,6 +5,8 @@ class Halean < Formula
   version "0.1.0-poc.8"
   license "Apache-2.0"
 
+  depends_on "uv"
+
   on_macos do
     on_arm do
       url "https://verilib.org/v2/repo/5471/releases/419c013ccb6889c6959ecb49025a44fd7a4a37d6/files/macos-arm64/HALean-macos-arm64.zip"
@@ -18,15 +20,13 @@ class Halean < Formula
     end
   end
 
-  depends_on "uv"
-
   def install
     libexec.install Dir["*"]
     bin.install_symlink libexec/"bin/halean-automation"
     bin.install_symlink libexec/"bin/halean-script"
     (bin/"halean-bridge").write <<~SH
       #!/bin/sh
-      exec "#{Formula["uv"].opt_bin}/uv" run --script "#{libexec}/bridge/bridge.py" "$@"
+      exec "#{formula_opt_bin("uv")}/uv" run --script "#{libexec}/bridge/bridge.py" "$@"
     SH
     chmod 0755, bin/"halean-bridge"
   end
